@@ -1,16 +1,51 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:padding="24dp"
     android:orientation="vertical"
-    android:padding="16dp"
-    tools:context=".AboutActivity">
+    android:gravity="center"
+    android:background="#3A352F">
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="About This App" />
+        android:layout_marginBottom="20dp"
+        android:text="About This App"
+        android:textColor="@color/gold_accent"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:text="Zakat Gold Calculator
+Version 1.0
+Developed by:
+Hazim Basar
+Bachelor in Information Technology, UiTM"
+        android:textAlignment="center"
+        android:textColor="@color/about_text_color"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/tv_link"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:autoLink="web"
+        android:clickable="true"
+        android:text="https://github.com/hazimbasar"
+        android:textAlignment="center"
+        android:textColor="@color/about_link_color"
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/ok_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="OK" />
 
 </LinearLayout>

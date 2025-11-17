@@ -48,7 +48,8 @@ public class MainActivity extends AppCompatActivity {
         int itemId = item.getItemId();
 
         if (itemId == R.id.menu_about) {
-            // startActivity(aboutIntent);
+            Intent aboutIntent = new Intent(this, AboutActivity.class);
+            startActivity(aboutIntent);
             Toast.makeText(this, "About action clicked!", Toast.LENGTH_SHORT).show();
             return true;
         } else if (itemId == R.id.menu_share) {

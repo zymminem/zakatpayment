@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Zakatpayment">
         <activity
+            android:name=".AboutActivity"
+            android:label="About" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>

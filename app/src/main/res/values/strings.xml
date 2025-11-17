@@ -28,4 +28,8 @@
     <string name="Settings">Settings</string>
     <string name="About">About</string>
     <string name="Share">Share</string>
+    <string name="about_title">About This App</string>
+    <string name="about_description">Zakat Gold Estimator\nVersion 1.0\n\nDeveloped by:\nHazim Basar\nDiploma in Computer Science, UiTM</string>
+    <string name="about_link">https://github.com/hazimbasar</string>
+    <string name="reset">Reset</string>
 </resources>
