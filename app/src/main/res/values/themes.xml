@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Zakatpayment" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/gold_accent</item>
+        <item name="colorSecondary">@color/dark_grey_input</item>
+        <item name="android:colorBackground">@color/black_background</item>
+        <item name="colorSurface">@color/dark_grey_input</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorOnBackground">@color/white_off</item>
+        <item name="colorOnSurface">@color/white_off</item>
+    </style>
+
+    <style name="Theme.Zakatpayment" parent="Base.Theme.Zakatpayment" />
+</resources>

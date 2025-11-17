@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zakat Payment</string>
+    <string name="weight_of_gold_grams">Weight of Gold (grams)</string>
+    <string name="enter_weight_in_grams">Enter weight in grams</string>
+    <string name="type_of_gold_threshold">Type of Gold (Threshold)</string>
+    <string name="keep_85g_nisab">Keep (85g nisab)</string>
+    <string name="wear_200g_uruf">Wear (200g uruf)</string>
+    <string name="current_gold_value_per_gram_rm">Current Gold Value per Gram (RM)</string>
+    <string name="rm_0_00">RM 0.00</string>
+    <string name="calculate">CALCULATE</string>
+    <string name="total_gold_value_rm">Total Gold Value (RM):</string>
+    <string name="zakat_threshold_used">Zakat Threshold Used:</string>
+    <string name="zakat_payable_value_rm">Zakat Payable Value (RM):</string>
+    <string name="enter_values_above_to_calculate">Enter values above to calculate</string>
+    <string name="title">ZAKAT GOLD CALCULATOR</string>
+    <string name="total_zakat_due">Total Zakat Due (RM): 0.00</string>
+    <string name="error_enter_gold_weight">Please enter gold weight</string>
+    <string name="error_enter_gold_value">Please enter gold value per gram</string>
+    <string name="error_weight_must_be_positive">Weight must be more than 0</string>
+    <string name="error_price_must_be_positive">Price must be more than 0</string>
+    <string name="total_gold_value">Total Gold Value: RM %.2f</string>
+    <string name="zakat_threshold">Zakat Threshold Used: %dg</string>
+    <string name="zakat_payable_value">Zakat Payable Value: RM %.2f</string>
+    <string name="total_zakat">Total Zakat Due: RM %.2f</string>
+    <string name="zakat_required">Zakat is required ✔</string>
+    <string name="no_zakat_required">Below Nisab – No Zakat Required</string>
+    <string name="Settings">Settings</string>
+    <string name="About">About</string>
+    <string name="Share">Share</string>
+</resources>
